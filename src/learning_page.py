@@ -580,7 +580,7 @@ def learning():
               <a class="help-btn" href="/contact">Contact</a>
             </nav>
 
-            <a href="#" class="btn btn-outline-light">Learn More</a>
+            <!-- <a href="#" class="btn btn-outline-light">Learn More</a> -->
           </div>
         </div>
       </header>
@@ -597,7 +597,8 @@ def learning():
 
           <!-- Card 1 -->
           <div class="energy-card">
-            <img src="/static/images/img7.png" alt="Solar Energy">
+            <a href="https://energypedia.info/wiki/Portal:Solar?gad_source=1&gad_campaignid=244216473&gbraid=0AAAAADlwAw-2p6s0QwXTgbL-VLPK27Nue&gclid=CjwKCAiAybfLBhAjEiwAI0mBBlLVi0BKvhAUSoqeWSNthfCCwoOq9VXcSHIhUYq7Auf5E1ad9ZtOCBoC6EIQAvD_BwE" target="_blank"
+   rel="noopener noreferrer"><img src="/static/images/img7.png" alt="Solar Energy"></a>
             <h3>Solar Energy System</h3>
             <p>A solar energy system harnesses sunlight using high-efficiency photovoltaic (PV) panels and converts it into usable electrical power. 
               This renewable energy solution helps reduce dependency on conventional grid electricity, lowers carbon emissions, and significantly cuts electricity costs. 
@@ -607,7 +608,8 @@ def learning():
 
           <!-- Card 2 -->
           <div class="energy-card">
-            <img src="/static/images/img8.png" alt="Wind Energy">
+            <a href="https://onecommunityglobal.org/wind-energy-setup-maintenance/?gad_source=1&gad_campaignid=1854253428&gbraid=0AAAAADsXl4LyXeXzrp5gIljHlYv2VqlpM&gclid=CjwKCAiAybfLBhAjEiwAI0mBBrdWDprmZMRurpj7westIKTK2DJVqj1Gv5NtFnrUhHZMLzxJIu9tCBoChD0QAvD_BwE" target="_blank"
+   rel="noopener noreferrer"><img src="/static/images/img8.png" alt="Wind Energy"></a>
             <h3>Wind Energy System</h3>
             <p>A wind energy system converts kinetic energy from moving air into electrical power using wind turbines. 
               As wind rotates the turbine blades, a generator produces clean and renewable electricity without emitting greenhouse gases. 
@@ -628,7 +630,8 @@ def learning():
           <!-- Card 4 -->
           <div class="energy-card">
             <img src="/static/images/img10.png" alt="Smart Meter">
-            <h3>Smart Energy Meter</h3>
+            <a href="https://indjst.org/articles/smart-energy-meter" target="_blank"
+   rel="noopener noreferrer"><h3>Smart Energy Meter</h3></a>
             <p>A smart energy meter monitors real-time electricity consumption and provides detailed insights into energy usage patterns. 
               It enables users to track power usage accurately, identify energy-saving opportunities, and manage consumption more efficiently. 
               With advanced data analytics and remote monitoring capabilities, smart meters support better decision-making, cost optimization, 
@@ -637,7 +640,8 @@ def learning():
 
           <!-- Card 5 -->
           <div class="energy-card">
-            <img src="/static/images/img11.png" alt="EV Charging">
+            <a href="https://www.iea.org/reports/global-ev-outlook-2025/electric-vehicle-charging" target="_blank"
+   rel="noopener noreferrer"><img src="/static/images/img11.png" alt="EV Charging"></a>
             <h3>EV Charging System</h3>
             <p>An EV charging system provides efficient and reliable charging for electric vehicles using renewable energy sources such as solar or wind power. 
               It supports fast and safe charging while optimizing energy consumption to reduce grid dependency and carbon emissions. 
@@ -647,7 +651,8 @@ def learning():
 
           <!-- Card 6 -->
           <div class="energy-card">
-            <img src="/static/images/img12.png" alt="Smart Grid">
+            <a href="https://www.oprenewables.com/smart-grid-integration-the-role-of-microgrids-in-modern-renewable-energy-systems/" target="_blank"
+   rel="noopener noreferrer"><img src="/static/images/img12.png" alt="Smart Grid"></a>
             <h3>Smart Grid Integration</h3>
             <p>Smart grid integration enables intelligent communication between energy producers, consumers, and storage systems to balance electricity supply and demand efficiently. 
               It uses advanced sensors, automation, and real-time data exchange to optimize power distribution, reduce energy losses, and enhance grid reliability. 

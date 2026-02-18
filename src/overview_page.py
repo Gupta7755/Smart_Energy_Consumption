@@ -681,7 +681,7 @@ def overviews():
                     <a href="/contact">Contact</a>
                   </nav>
 
-                  <a href="#" class="btn btn-outline-light">Learn More</a>
+                  <!-- <a href="#" class="btn btn-outline-light">Learn More</a> -->
                 </div>
               </div>
             </header>

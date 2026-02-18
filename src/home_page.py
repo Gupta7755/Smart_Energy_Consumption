@@ -988,7 +988,7 @@ def home():
               <a class="help-btn" href="/contact">Contact</a>
             </nav>
 
-            <a href="#" class="btn btn-outline-light">Learn More</a>
+            <!-- <a href="#" class="btn btn-outline-light">Learn More</a> -->
           </div>
         </div>
       </header>
@@ -1012,35 +1012,7 @@ def home():
         </div>
       </section>
 
-      <!-- Solutions Section -->
-      <section class="solutions" id="one">
-        <div class="container">
-          <div class="solutions-grid">
-            <div>
-              <h2 class="heading-display">About Our Solutions</h2>
-              <p>
-                Our smart energy solutions leverage advanced data analytics, IoT
-                integration, and intelligent automation to deliver unprecedented
-                visibility and control over your energy consumption
-              </p>
-            </div>
-            <div class="solutions-cards">
-              <div class="solution-card">
-                <h3 class="heading-display">Intelligent</h3>
-                <p>Optimize energy use and reduce costs with our</p>
-              </div>
-              <div class="solution-card">
-                <h3 class="heading-display">Distributed</h3>
-                <p>Harness renewable energy</p>
-              </div>
-              <div class="solution-card">
-                <h3 class="heading-display">Energy Efficiency</h3>
-                <p>Unlock your energy-</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      
 
       <!-- Features Section -->
       <section class="features">
@@ -1081,29 +1053,6 @@ def home():
         </div>
       </section>
 
-      <!-- Partner Section -->
-      <section class="partner">
-        <div class="container">
-          <div class="partner-grid">
-            <div>
-              <span class="label-accent">Partner with Us</span>
-              <h2 class="heading-display">
-                Transforming Energy<br>
-                Efficiency Together
-              </h2>
-              <p>
-                At our company, we believe that smart energy solutions are the key to a
-                sustainable future. By partnering with us, you'll gain access to the latest
-                technologies, expert guidance
-              </p>
-              <a href="#" class="btn btn-primary">Get Started</a>
-            </div>
-            <div>
-              <img src="/static/images/i1.png" alt="Energy facility" class="partner-image">
-            </div>
-          </div>
-        </div>
-      </section>
 
       <!-- Expertise Section -->
       <section class="expertise">
